@@ -6,7 +6,7 @@
 
 Based in Ontario, Canada.
 
-- Prev AI/ML @ Magic Hour (YC W24)
+- Prev AI/ML @ [Magic Hour](https://www.ycombinator.com/companies/magic-hour) (YC W24)
 - Side project: [Zov](https://github.com/shahmerrkhan/zov), a Linux screen buddy
 - Trying to get into CS at Waterloo
 - Looking for a software engineering internship starting February 2027
