@@ -7,22 +7,14 @@
 Based in Ontario, Canada.
 
 - Prev AI/ML @ [Magic Hour](https://www.ycombinator.com/companies/magic-hour) (YC W24)
-- Side project: [Zov](https://github.com/shahmerrkhan/zov), a Linux screen buddy
+- Side project: [tgm](https://github.com/shahmerrkhan/terminal-gmail), a Gmail client that runs in the terminal. Cut its search peak memory from 576 MB to 178 MB ([write-up](https://shahmerrkhan.vercel.app/writing/tgm-search-memory/))
 - Trying to get into CS at Waterloo
 - Looking for a SWE internship 
 - Into startups right now. Long term, I want to build products on a real engineering team at big tech.
 
 ## Open Source
 
-Merged:
 - [Roboflow Supervision](https://github.com/roboflow/supervision/pull/3451) - fixed reversed bounding boxes crashing or misdrawing across 14 annotators, with regression tests
-
-Open PRs:
-- [traceroot Codex plugin](https://github.com/traceroot-ai/traceroot-codex-plugin/pull/47) - negative max_chars was disabling the text limit and sending the full field
-- [traceroot Dify plugin](https://github.com/traceroot-ai/traceroot-dify-plugin/pull/3) - plain http base URL check could be bypassed with a numeric IP address
-- [traceroot Pi extension](https://github.com/traceroot-ai/traceroot-pi-extension/pull/26) - tokens were still showing in some URLs after redaction
-- [Freebuff](https://github.com/CodebuffAI/freebuff/pull/1979) - private hostname check missed localhost with a trailing dot
-- [0security](https://github.com/0sec-labs/0security/pull/1651) - rc10 was being treated as older than rc2
 
 ## Hackathons
 
@@ -40,5 +32,6 @@ Open PRs:
 
 ## Contact
 
-- Email: m.shahameer.khan8@gmail.com
+- Email: m.shahmeer.khan8@gmail.com
 - LinkedIn: https://www.linkedin.com/in/shahmerrkhann
+- Website: https://shahmerrkhan.vercel.app
