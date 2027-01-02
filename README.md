@@ -6,7 +6,8 @@
 
 Based in Ontario, Canada.
 
-- Prev AI/ML @ [Magic Hour](https://www.ycombinator.com/companies/magic-hour) (YC W24)
+- <img src="https://magichour.ai/favicon-32x32.png" width="18" /> Prev AI/ML @ [Magic Hour](https://www.ycombinator.com/companies/magic-hour) (YC W24)
+- Prev SWE @ Sportiner, worked on a live product with 300+ users, shipping features straight to production
 - Side project: [tgm](https://github.com/shahmerrkhan/terminal-gmail), a Gmail client that runs in the terminal. Cut its search peak memory from 576 MB to 178 MB ([write-up](https://shahmerrkhan.vercel.app/writing/where-576-mb-was-going-in-tgms-search-index/))
 - Trying to get into CS at Waterloo
 - Looking for a SWE internship 
