@@ -13,8 +13,9 @@ Based in Ontario, Canada.
 - Into startups right now. Long term, I want to build products on a real engineering team at big tech.
 
 ## Open Source
-
 - [Roboflow Supervision](https://github.com/roboflow/supervision/pull/3451) - fixed reversed bounding boxes crashing or misdrawing across 14 annotators, with regression tests
+- [TraceRoot](https://github.com/traceroot-ai/traceroot-pi-extension/pull/26) - fixed URL token redaction so tokens in fragments and camelCase names like `authToken` are hidden in status/startup display
+- [0security](https://github.com/0sec-labs/0security/pull/1651) - fixed pre-release version ordering so `rc10` is no longer treated as older than `rc2`
 
 ## Hackathons
 
