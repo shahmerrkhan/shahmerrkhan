@@ -7,7 +7,7 @@
 Based in Ontario, Canada.
 
 - Prev AI/ML @ [Magic Hour](https://www.ycombinator.com/companies/magic-hour) (YC W24)
-- Side project: [tgm](https://github.com/shahmerrkhan/terminal-gmail), a Gmail client that runs in the terminal. Cut its search peak memory from 576 MB to 178 MB ([write-up](https://shahmerrkhan.vercel.app/writing/tgm-search-memory/))
+- Side project: [tgm](https://github.com/shahmerrkhan/terminal-gmail), a Gmail client that runs in the terminal. Cut its search peak memory from 576 MB to 178 MB ([write-up](https://shahmerrkhan.vercel.app/writing/where-576-mb-was-going-in-tgms-search-index/))
 - Trying to get into CS at Waterloo
 - Looking for a SWE internship 
 - Into startups right now. Long term, I want to build products on a real engineering team at big tech.
