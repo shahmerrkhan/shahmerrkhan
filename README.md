@@ -21,9 +21,7 @@ Based in Ontario, Canada.
 
 ## Hackathons
 
-| Hackathon | Result |
-| --- | --- |
-| CommuniHacks | 2nd place |
+- CommuniHacks | 🥈
 
 ## Stack
 
